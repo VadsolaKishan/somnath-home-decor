@@ -8,7 +8,9 @@
   </picture>
 </a>
 
-<br /><br />
+<br />
+
+<img src="https://somnath-home-decor.vercel.app/images/logo/somnath-3d-line.svg" alt="" width="560" />
 
 **Official Business Website & Digital Tile Catalogue**
 
