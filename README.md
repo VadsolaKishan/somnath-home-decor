@@ -4,13 +4,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://somnath-home-decor.vercel.app/images/logo/somnath-logo-light.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://somnath-home-decor.vercel.app/images/logo/somnath-logo-dark.svg" />
-    <img src="https://somnath-home-decor.vercel.app/images/logo/somnath-logo-dark.svg" alt="SOMNATH HOME DECOR" width="290" />
+    <img src="https://somnath-home-decor.vercel.app/images/logo/somnath-logo-dark.svg" alt="SOMNATH HOME DECOR" width="340" />
   </picture>
 </a>
 
-<br />
-
-# SOMNATH HOME DECOR
+<br /><br />
 
 **Official Business Website & Digital Tile Catalogue**
 
