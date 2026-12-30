@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/images/logo/somnath-logo-dark.svg" alt="SOMNATH HOME DECOR" width="250" />
+<img src="somnath-mark.png" alt="SOMNATH HOME DECOR" width="110" />
 
 # SOMNATH HOME DECOR
 
